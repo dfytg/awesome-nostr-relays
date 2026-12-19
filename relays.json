@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "generated_at": "2026-12-18T21:50:46Z",
+  "generated_at": "2026-12-19T04:53:16Z",
   "monitor": {
     "frequency_seconds": 10800,
     "timeout_ms": 30000,
@@ -13,8 +13,8 @@
   },
   "summary": {
     "total": 107,
-    "healthy": 73,
-    "flaky": 0,
+    "healthy": 71,
+    "flaky": 2,
     "warn": 0,
     "dead": 19,
     "stale": 0,
@@ -115,11 +115,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 732
+        "rtt_open_ms": 662
       }
     },
     {
@@ -140,11 +140,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 919,
+        "rtt_open_ms": 1120,
         "supported_nips": [],
         "nip11_software": "NFDB",
         "nip11_version": "2.0 γ5"
@@ -165,11 +165,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:41Z",
-        "last_success": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 154,
+        "rtt_open_ms": 413,
         "supported_nips": [
           1,
           2,
@@ -200,11 +200,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 756,
+        "rtt_open_ms": 690,
         "supported_nips": [
           1,
           11,
@@ -230,11 +230,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:41Z",
-        "last_success": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 108,
+        "rtt_open_ms": 348,
         "supported_nips": [
           1,
           11
@@ -254,11 +254,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:11Z",
+        "last_success": "2026-12-19T04:52:11Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 280,
+        "rtt_open_ms": 144,
         "supported_nips": [
           1,
           2,
@@ -296,9 +296,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:11Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake"
       }
@@ -321,11 +321,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 815,
+        "rtt_open_ms": 924,
         "supported_nips": [],
         "nip11_software": "NFDB",
         "nip11_version": "2.0 γ5"
@@ -344,11 +344,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 774,
+        "rtt_open_ms": 621,
         "supported_nips": [
           1,
           11,
@@ -383,11 +383,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:41Z",
-        "last_success": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 138,
+        "rtt_open_ms": 669,
         "supported_nips": [
           1,
           2,
@@ -420,7 +420,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:11Z",
         "last_success": "2026-09-12T22:56:42Z",
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -454,11 +454,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 773,
+        "rtt_open_ms": 690,
         "supported_nips": [
           1,
           11,
@@ -486,11 +486,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 753,
+        "rtt_open_ms": 928,
         "supported_nips": [
           1,
           11,
@@ -525,11 +525,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:41Z",
-        "last_success": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 136,
+        "rtt_open_ms": 510,
         "supported_nips": [
           1,
           2,
@@ -556,11 +556,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 806,
+        "rtt_open_ms": 620,
         "supported_nips": [
           1,
           11,
@@ -588,11 +588,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:11Z",
+        "last_success": "2026-12-19T04:52:11Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 303,
+        "rtt_open_ms": 242,
         "supported_nips": [
           1,
           9,
@@ -621,9 +621,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": null,
-        "consecutive_failures": 372,
+        "consecutive_failures": 373,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 502 during WebSocket handshake"
       }
@@ -641,11 +641,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 435,
+        "rtt_open_ms": 364,
         "supported_nips": [
           1,
           11,
@@ -670,11 +670,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:11Z",
+        "last_success": "2026-12-19T04:52:11Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 314,
+        "rtt_open_ms": 176,
         "supported_nips": [
           1,
           2,
@@ -712,11 +712,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 782,
+        "rtt_open_ms": 608,
         "supported_nips": [
           1,
           2,
@@ -747,11 +747,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:18Z",
+        "last_success": "2026-12-19T04:52:18Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 768,
+        "rtt_open_ms": 894,
         "supported_nips": [
           1,
           2,
@@ -785,11 +785,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:41Z",
-        "last_success": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 133,
+        "rtt_open_ms": 411,
         "supported_nips": [
           1,
           2,
@@ -823,11 +823,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 837,
+        "rtt_open_ms": 704,
         "supported_nips": [
           1,
           2,
@@ -864,11 +864,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 758,
+        "rtt_open_ms": 763,
         "supported_nips": [],
         "nip11_software": "NFDB",
         "nip11_version": "2.0 γ5"
@@ -890,11 +890,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 765,
+        "rtt_open_ms": 767,
         "supported_nips": [
           1,
           2,
@@ -925,11 +925,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 833,
+        "rtt_open_ms": 744,
         "supported_nips": [
           1,
           2,
@@ -964,7 +964,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:11Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -981,12 +981,12 @@
       "topics": [],
       "network": "clearnet",
       "health": {
-        "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "state": "flaky",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": "2026-12-18T21:49:43Z",
-        "consecutive_failures": 0,
-        "last_outcome": "success",
-        "rtt_open_ms": 970,
+        "consecutive_failures": 1,
+        "last_outcome": "failure",
+        "last_error": "unexpected HTTP status 502 during WebSocket handshake",
         "supported_nips": [
           1,
           2,
@@ -1018,7 +1018,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:11Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -1037,11 +1037,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 676,
+        "rtt_open_ms": 516,
         "supported_nips": [
           1,
           2,
@@ -1081,11 +1081,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 426,
+        "rtt_open_ms": 633,
         "supported_nips": [
           1,
           2,
@@ -1113,11 +1113,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:11Z",
+        "last_success": "2026-12-19T04:52:11Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 294,
+        "rtt_open_ms": 218,
         "supported_nips": [
           1,
           2,
@@ -1144,9 +1144,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 302 during WebSocket handshake"
       }
@@ -1164,11 +1164,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 752,
+        "rtt_open_ms": 623,
         "supported_nips": [
           1,
           11,
@@ -1197,11 +1197,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 695,
+        "rtt_open_ms": 628,
         "supported_nips": [
           1,
           11,
@@ -1234,11 +1234,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 650,
+        "rtt_open_ms": 566,
         "supported_nips": [
           1,
           2,
@@ -1265,11 +1265,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 213,
+        "rtt_open_ms": 219,
         "supported_nips": [
           1,
           2,
@@ -1308,11 +1308,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 730,
+        "rtt_open_ms": 692,
         "supported_nips": [
           1,
           11,
@@ -1345,11 +1345,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 717,
+        "rtt_open_ms": 721,
         "supported_nips": [],
         "nip11_software": "NFDB",
         "nip11_version": "2.0 γ5"
@@ -1372,11 +1372,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 701,
+        "rtt_open_ms": 500,
         "supported_nips": [
           1,
           11,
@@ -1409,7 +1409,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:41Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": "2026-09-10T11:07:46Z",
         "consecutive_failures": 13,
         "last_outcome": "blocked",
@@ -1445,11 +1445,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 265
+        "rtt_open_ms": 231
       }
     },
     {
@@ -1470,11 +1470,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 168,
+        "rtt_open_ms": 321,
         "supported_nips": [
           1,
           2,
@@ -1505,11 +1505,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:42Z",
-        "last_success": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 209,
+        "rtt_open_ms": 165,
         "supported_nips": [
           1,
           4,
@@ -1559,11 +1559,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 747,
+        "rtt_open_ms": 689,
         "supported_nips": [
           1,
           11,
@@ -1590,9 +1590,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:42Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": "2026-09-19T22:52:29Z",
-        "consecutive_failures": 282,
+        "consecutive_failures": 283,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 301 during WebSocket handshake",
         "supported_nips": [
@@ -1622,11 +1622,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 385,
+        "rtt_open_ms": 307,
         "supported_nips": [
           1,
           2,
@@ -1663,9 +1663,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:50:45Z",
+        "last_checked": "2026-12-19T04:53:15Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "probe timed out after 30s"
       }
@@ -1681,11 +1681,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 977,
+        "rtt_open_ms": 917,
         "supported_nips": [
           1,
           11,
@@ -1710,11 +1710,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 1042,
+        "rtt_open_ms": 1244,
         "supported_nips": [
           1,
           2,
@@ -1751,11 +1751,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 847,
+        "rtt_open_ms": 679,
         "supported_nips": [
           1,
           2,
@@ -1788,11 +1788,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 652,
+        "rtt_open_ms": 487,
         "supported_nips": [
           1,
           11,
@@ -1829,11 +1829,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 640,
+        "rtt_open_ms": 548,
         "supported_nips": [
           1,
           2,
@@ -1860,11 +1860,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 759,
+        "rtt_open_ms": 584,
         "supported_nips": [
           1,
           9,
@@ -1889,11 +1889,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 765,
+        "rtt_open_ms": 647,
         "supported_nips": [
           1,
           11,
@@ -1921,11 +1921,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 737,
+        "rtt_open_ms": 582,
         "supported_nips": [
           1,
           11,
@@ -1947,11 +1947,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 246,
+        "rtt_open_ms": 139,
         "supported_nips": [
           1,
           2,
@@ -1983,11 +1983,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
+        "last_success": "2026-12-19T04:52:12Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 287,
+        "rtt_open_ms": 129,
         "supported_nips": [
           1,
           2,
@@ -2022,9 +2022,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-08-31T20:45:43Z",
-        "consecutive_failures": 371,
+        "consecutive_failures": 372,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake",
         "supported_nips": [
@@ -2051,9 +2051,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-08-31T20:45:43Z",
-        "consecutive_failures": 371,
+        "consecutive_failures": 372,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake",
         "supported_nips": [
@@ -2080,9 +2080,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-08-31T20:45:43Z",
-        "consecutive_failures": 371,
+        "consecutive_failures": 372,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake",
         "supported_nips": [
@@ -2109,11 +2109,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 731,
+        "rtt_open_ms": 712,
         "supported_nips": [
           1,
           11,
@@ -2138,9 +2138,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-08-31T20:45:43Z",
-        "consecutive_failures": 371,
+        "consecutive_failures": 372,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake",
         "supported_nips": [
@@ -2167,11 +2167,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 657,
+        "rtt_open_ms": 612,
         "supported_nips": [
           1,
           11,
@@ -2200,11 +2200,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 703,
+        "rtt_open_ms": 493,
         "supported_nips": [
           1,
           11,
@@ -2227,9 +2227,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:50:46Z",
+        "last_checked": "2026-12-19T04:53:15Z",
         "last_success": "2026-11-20T11:15:59Z",
-        "consecutive_failures": 62,
+        "consecutive_failures": 63,
         "last_outcome": "failure",
         "last_error": "probe timed out after 30s",
         "supported_nips": [
@@ -2255,11 +2255,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 283,
+        "rtt_open_ms": 233,
         "supported_nips": [
           1,
           11,
@@ -2284,11 +2284,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 676,
+        "rtt_open_ms": 639,
         "supported_nips": [
           1,
           11,
@@ -2312,11 +2312,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 373,
+        "rtt_open_ms": 231,
         "supported_nips": [
           40,
           9,
@@ -2340,7 +2340,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2361,7 +2361,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2382,7 +2382,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:12Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2403,11 +2403,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 563,
+        "rtt_open_ms": 918,
         "supported_nips": [
           1,
           2,
@@ -2441,11 +2441,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 531,
+        "rtt_open_ms": 655,
         "supported_nips": [
           1,
           2,
@@ -2480,9 +2480,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-11-02T10:52:15Z",
-        "consecutive_failures": 115,
+        "consecutive_failures": 116,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 502 during WebSocket handshake",
         "supported_nips": [
@@ -2514,12 +2514,12 @@
       "topics": [],
       "network": "clearnet",
       "health": {
-        "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "state": "flaky",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-12-18T21:49:44Z",
-        "consecutive_failures": 0,
-        "last_outcome": "success",
-        "rtt_open_ms": 1280,
+        "consecutive_failures": 1,
+        "last_outcome": "failure",
+        "last_error": "unexpected HTTP status 503 during WebSocket handshake",
         "supported_nips": [
           1,
           4,
@@ -2554,9 +2554,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 502 during WebSocket handshake"
       }
@@ -2572,11 +2572,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 856,
+        "rtt_open_ms": 938,
         "supported_nips": [
           1,
           2,
@@ -2604,9 +2604,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": "2026-11-05T06:22:29Z",
-        "consecutive_failures": 107,
+        "consecutive_failures": 108,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 503 during WebSocket handshake",
         "supported_nips": [
@@ -2639,9 +2639,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:46Z",
+        "last_checked": "2026-12-19T04:52:16Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "tls error: tls handshake eof"
       }
@@ -2662,11 +2662,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:43Z",
-        "last_success": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
+        "last_success": "2026-12-19T04:52:13Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 149,
+        "rtt_open_ms": 390,
         "supported_nips": [
           1,
           2,
@@ -2698,11 +2698,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:49Z",
-        "last_success": "2026-12-18T21:49:49Z",
+        "last_checked": "2026-12-19T04:52:18Z",
+        "last_success": "2026-12-19T04:52:18Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 1925,
+        "rtt_open_ms": 1032,
         "supported_nips": [
           1,
           2,
@@ -2724,7 +2724,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2741,7 +2741,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:23Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2762,9 +2762,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:46Z",
+        "last_checked": "2026-12-19T04:52:16Z",
         "last_success": "2026-11-26T16:44:25Z",
-        "consecutive_failures": 44,
+        "consecutive_failures": 45,
         "last_outcome": "failure",
         "last_error": "tls error: tls handshake eof"
       }
@@ -2786,9 +2786,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:47Z",
+        "last_checked": "2026-12-19T04:52:16Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "tls error: received fatal alert: InternalError"
       }
@@ -2806,9 +2806,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 530 during WebSocket handshake"
       }
@@ -2828,7 +2828,7 @@
       "network": "clearnet",
       "health": {
         "state": "blocked",
-        "last_checked": "2026-12-18T21:49:43Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "blocked",
@@ -2849,9 +2849,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:50:46Z",
+        "last_checked": "2026-12-19T04:53:16Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "probe timed out after 30s"
       }
@@ -2868,11 +2868,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 702,
+        "rtt_open_ms": 733,
         "supported_nips": [
           1,
           11,
@@ -2900,11 +2900,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 721,
+        "rtt_open_ms": 728,
         "supported_nips": [
           1,
           11,
@@ -2931,9 +2931,9 @@
       "network": "clearnet",
       "health": {
         "state": "dead",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
         "last_success": null,
-        "consecutive_failures": 383,
+        "consecutive_failures": 384,
         "last_outcome": "failure",
         "last_error": "unexpected HTTP status 200 during WebSocket handshake"
       }
@@ -2950,11 +2950,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:44Z",
-        "last_success": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 678,
+        "rtt_open_ms": 722,
         "supported_nips": [
           1,
           11,
@@ -2982,11 +2982,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 720,
+        "rtt_open_ms": 686,
         "supported_nips": [
           1,
           11,
@@ -3014,11 +3014,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 675,
+        "rtt_open_ms": 574,
         "supported_nips": [
           1,
           11,
@@ -3046,11 +3046,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 687,
+        "rtt_open_ms": 510,
         "supported_nips": [
           1,
           11,
@@ -3078,11 +3078,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 686,
+        "rtt_open_ms": 476,
         "supported_nips": [
           1,
           11,
@@ -3109,11 +3109,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 687,
+        "rtt_open_ms": 499,
         "supported_nips": [
           1,
           11,
@@ -3140,11 +3140,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 675,
+        "rtt_open_ms": 475,
         "supported_nips": [
           1,
           11,
@@ -3171,11 +3171,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 702,
+        "rtt_open_ms": 465,
         "supported_nips": [
           1,
           11,
@@ -3203,11 +3203,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 690,
+        "rtt_open_ms": 475,
         "supported_nips": [
           1,
           11,
@@ -3235,11 +3235,11 @@
       "network": "clearnet",
       "health": {
         "state": "healthy",
-        "last_checked": "2026-12-18T21:49:45Z",
-        "last_success": "2026-12-18T21:49:45Z",
+        "last_checked": "2026-12-19T04:52:14Z",
+        "last_success": "2026-12-19T04:52:14Z",
         "consecutive_failures": 0,
         "last_outcome": "success",
-        "rtt_open_ms": 691,
+        "rtt_open_ms": 481,
         "supported_nips": [
           1,
           11,
@@ -3266,7 +3266,7 @@
       "network": "tor",
       "health": {
         "state": "skipped",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "skipped"
@@ -3284,7 +3284,7 @@
       "network": "tor",
       "health": {
         "state": "skipped",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "skipped"
@@ -3306,7 +3306,7 @@
       "network": "tor",
       "health": {
         "state": "skipped",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "skipped"
@@ -3328,7 +3328,7 @@
       "network": "tor",
       "health": {
         "state": "skipped",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "skipped"
@@ -3348,7 +3348,7 @@
       "network": "tor",
       "health": {
         "state": "skipped",
-        "last_checked": "2026-12-18T21:49:44Z",
+        "last_checked": "2026-12-19T04:52:13Z",
         "last_success": null,
         "consecutive_failures": 0,
         "last_outcome": "skipped"
