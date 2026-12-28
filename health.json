@@ -1,66 +1,66 @@
 {
-  "last_run": "2026-12-28T00:53:21.635782657Z",
+  "last_run": "2026-12-28T11:09:09.193354138Z",
   "entries": {
     "ws://bitcoinr6de5lkvx4tpwdmzrdfdpla5sya2afwpcabjup2xpi5dulbad.onion/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "skipped"
     },
     "ws://nostrland2gdw7g3y77ctftovvil76vquipymo7tsctlxpiwknevzfid.onion/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "skipped"
     },
     "ws://nostrwinemdptvqukjttinajfeedhf46hfd5bz2aj2q5uwp7zros3nad.onion/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "skipped"
     },
     "ws://oxtrdevav64z64yb7x6rjg4ntzqjhedm5b5zjqulugknhzr46ny2qbad.onion/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "skipped"
     },
     "ws://skzzn6cimfdv5e2phjc4yr5v7ikbxtn5f7dkwn5c7v47tduzlbosqmqd.onion/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "skipped"
     },
     "wss://140.f7z.io/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 461
+      "rtt_open_ms": 692
     },
     "wss://algo.utxo.one/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 530 during WebSocket handshake"
     },
     "wss://atlas.nostr.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 477,
+      "rtt_open_ms": 854,
       "supported_nips": [],
       "nip11_software": "NFDB",
       "nip11_version": "2.0 γ5"
     },
     "wss://bitcoiner.social/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 182,
+      "rtt_open_ms": 165,
       "supported_nips": [
         1,
         2,
@@ -77,11 +77,11 @@
       "nip11_version": "1.1.3"
     },
     "wss://bookmarks.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 429,
+      "rtt_open_ms": 586,
       "supported_nips": [
         1,
         11,
@@ -93,11 +93,11 @@
       "nip11_version": "n/a"
     },
     "wss://bucket.coracle.social/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 308,
+      "rtt_open_ms": 476,
       "supported_nips": [
         1,
         11
@@ -105,11 +105,11 @@
       "nip11_software": "https://github.com/coracle-social/bucket"
     },
     "wss://christpill.nostr1.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 169,
+      "rtt_open_ms": 173,
       "supported_nips": [
         1,
         2,
@@ -131,28 +131,28 @@
       "nip11_version": "strfry v315-3cff8c9"
     },
     "wss://ditto.pub/relay": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake"
     },
     "wss://eden.nostr.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 574,
+      "rtt_open_ms": 857,
       "supported_nips": [],
       "nip11_software": "NFDB",
       "nip11_version": "2.0 γ5"
     },
     "wss://feedback.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 442,
+      "rtt_open_ms": 599,
       "supported_nips": [
         1,
         11,
@@ -167,11 +167,11 @@
       "nip11_version": "n/a"
     },
     "wss://filter.nostr.wine/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 311,
+      "rtt_open_ms": 724,
       "supported_nips": [
         1,
         2,
@@ -189,7 +189,7 @@
       "nip11_version": "1.6"
     },
     "wss://groups.0xchat.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
       "last_success": "2026-09-12T22:56:42Z",
       "consecutive_failures": 0,
       "last_outcome": "blocked",
@@ -208,11 +208,11 @@
       "nip11_version": "n/a"
     },
     "wss://haven.girino.org/outbox": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 592,
+      "rtt_open_ms": 773,
       "supported_nips": [
         1,
         11,
@@ -227,11 +227,11 @@
       "nip11_version": "(devel)"
     },
     "wss://impromptu.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 438,
+      "rtt_open_ms": 642,
       "supported_nips": [
         1,
         11,
@@ -246,11 +246,11 @@
       "nip11_version": "n/a"
     },
     "wss://inbox.nostr.wine/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 297,
+      "rtt_open_ms": 604,
       "supported_nips": [
         1,
         2,
@@ -264,11 +264,11 @@
       "nip11_version": "0.1.4"
     },
     "wss://lang.relays.land/ar": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 389,
+      "rtt_open_ms": 497,
       "supported_nips": [
         1,
         11,
@@ -283,11 +283,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/de": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 406,
+      "rtt_open_ms": 462,
       "supported_nips": [
         1,
         11,
@@ -302,18 +302,18 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/en": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake"
     },
     "wss://lang.relays.land/es": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 369,
+      "rtt_open_ms": 504,
       "supported_nips": [
         1,
         11,
@@ -328,11 +328,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/fr": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 380,
+      "rtt_open_ms": 497,
       "supported_nips": [
         1,
         11,
@@ -347,11 +347,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/it": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 397,
+      "rtt_open_ms": 466,
       "supported_nips": [
         1,
         11,
@@ -366,11 +366,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/ja": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 383,
+      "rtt_open_ms": 512,
       "supported_nips": [
         1,
         11,
@@ -385,11 +385,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/ko": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 412,
+      "rtt_open_ms": 491,
       "supported_nips": [
         1,
         11,
@@ -404,11 +404,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/pt": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 374,
+      "rtt_open_ms": 471,
       "supported_nips": [
         1,
         11,
@@ -423,11 +423,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/ru": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 381,
+      "rtt_open_ms": 521,
       "supported_nips": [
         1,
         11,
@@ -442,11 +442,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/tr": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 376,
+      "rtt_open_ms": 506,
       "supported_nips": [
         1,
         11,
@@ -461,11 +461,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/vi": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 366,
+      "rtt_open_ms": 462,
       "supported_nips": [
         1,
         11,
@@ -480,11 +480,11 @@
       "nip11_version": "n/a"
     },
     "wss://lang.relays.land/zh": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 383,
+      "rtt_open_ms": 464,
       "supported_nips": [
         1,
         11,
@@ -499,11 +499,11 @@
       "nip11_version": "n/a"
     },
     "wss://lockbox.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 494,
+      "rtt_open_ms": 768,
       "supported_nips": [
         1,
         11,
@@ -518,11 +518,11 @@
       "nip11_version": "n/a"
     },
     "wss://news.utxo.one/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 119,
+      "rtt_open_ms": 272,
       "supported_nips": [
         1,
         9,
@@ -536,18 +536,18 @@
       "nip11_version": "0.1.0"
     },
     "wss://nfrelay.app/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": null,
-      "consecutive_failures": 400,
-      "last_outcome": "blocked",
-      "last_error": "forbidden by upstream (HTTP 403)"
+      "consecutive_failures": 401,
+      "last_outcome": "failure",
+      "last_error": "unexpected HTTP status 502 during WebSocket handshake"
     },
     "wss://njump.me/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 274,
+      "rtt_open_ms": 377,
       "supported_nips": [
         1,
         11,
@@ -562,11 +562,11 @@
       "nip11_version": "n/a"
     },
     "wss://noornode.nostr1.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 172,
+      "rtt_open_ms": 153,
       "supported_nips": [
         1,
         2,
@@ -588,11 +588,11 @@
       "nip11_version": "strfry v315-3cff8c9"
     },
     "wss://nos.lol/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 470,
+      "rtt_open_ms": 759,
       "supported_nips": [
         1,
         9,
@@ -608,9 +608,9 @@
       "nip11_version": "1.1.3-20-gdf45a45-local"
     },
     "wss://nos.xmark.cc/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
       "last_success": "2026-11-05T06:22:29Z",
-      "consecutive_failures": 138,
+      "consecutive_failures": 139,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 503 during WebSocket handshake",
       "supported_nips": [
@@ -627,11 +627,11 @@
       "nip11_version": "0.1.2"
     },
     "wss://nostr-01.yakihonne.com/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 988,
+      "rtt_open_ms": 875,
       "supported_nips": [
         1,
         2,
@@ -650,11 +650,11 @@
       "nip11_version": "0.9.6-8-g013d611"
     },
     "wss://nostr.bitcoiner.social/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 196,
+      "rtt_open_ms": 154,
       "supported_nips": [
         1,
         2,
@@ -671,9 +671,9 @@
       "nip11_version": "1.1.3"
     },
     "wss://nostr.bitcoinplebs.de/": {
-      "last_checked": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-11-02T10:52:15Z",
-      "consecutive_failures": 146,
+      "consecutive_failures": 147,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 502 during WebSocket handshake",
       "supported_nips": [
@@ -695,11 +695,11 @@
       "nip11_version": "2.0.0"
     },
     "wss://nostr.einundzwanzig.space/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 451,
+      "rtt_open_ms": 850,
       "supported_nips": [
         1,
         2,
@@ -717,21 +717,21 @@
       "nip11_version": "0.10.0"
     },
     "wss://nostr.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 469,
+      "rtt_open_ms": 793,
       "supported_nips": [],
       "nip11_software": "NFDB",
       "nip11_version": "2.0 γ5"
     },
     "wss://nostr.lopp.social/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 423,
+      "rtt_open_ms": 861,
       "supported_nips": [
         1,
         2,
@@ -748,11 +748,11 @@
       "nip11_version": "1.1.2"
     },
     "wss://nostr.mom/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 470,
+      "rtt_open_ms": 727,
       "supported_nips": [
         1,
         9,
@@ -767,18 +767,18 @@
       "nip11_version": "1.1.3-20-gdf45a45-local"
     },
     "wss://nostr.mutinywallet.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: No address associated with hostname"
     },
     "wss://nostr.oxtr.dev/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 783,
+      "rtt_open_ms": 650,
       "supported_nips": [
         1,
         2,
@@ -795,18 +795,18 @@
       "nip11_version": "1.0.4"
     },
     "wss://nostr.plebchain.org/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: Name or service not known"
     },
     "wss://nostr.superfriends.online/": {
-      "last_checked": "2026-12-28T00:52:20Z",
-      "last_success": "2026-12-28T00:52:20Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 435,
+      "rtt_open_ms": 652,
       "supported_nips": [
         1,
         2,
@@ -824,11 +824,11 @@
       "nip11_version": "1.1.2-148-g4cd3cf6"
     },
     "wss://nostr.wine/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 195,
+      "rtt_open_ms": 573,
       "supported_nips": [
         1,
         2,
@@ -844,25 +844,25 @@
       "nip11_version": "0.3.3"
     },
     "wss://nostr.zebedee.cloud/": {
-      "last_checked": "2026-12-28T00:52:21Z",
+      "last_checked": "2026-12-28T11:08:09Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "tls error: tls handshake eof"
     },
     "wss://nrelay-jp.c-stellar.net/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "forbidden by upstream (HTTP 403)"
     },
     "wss://offchain.pub/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 217,
+      "rtt_open_ms": 206,
       "supported_nips": [
         1,
         2,
@@ -879,18 +879,18 @@
       "nip11_version": "1.1.3"
     },
     "wss://pareto.space/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 302 during WebSocket handshake"
     },
     "wss://personal.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 402,
+      "rtt_open_ms": 579,
       "supported_nips": [
         1,
         11,
@@ -905,11 +905,11 @@
       "nip11_version": "n/a"
     },
     "wss://pow.relays.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 376,
+      "rtt_open_ms": 567,
       "supported_nips": [
         1,
         11,
@@ -924,11 +924,11 @@
       "nip11_version": "n/a"
     },
     "wss://premium.primal.net/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 412,
+      "rtt_open_ms": 527,
       "supported_nips": [
         1,
         2,
@@ -945,11 +945,11 @@
       "nip11_version": "1.1.3"
     },
     "wss://primus.nostr1.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:04Z",
+      "last_success": "2026-12-28T11:08:04Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 101,
+      "rtt_open_ms": 157,
       "supported_nips": [
         1,
         2,
@@ -971,21 +971,21 @@
       "nip11_version": "strfry v315-3cff8c9"
     },
     "wss://puravida.nostr.land/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 487,
+      "rtt_open_ms": 847,
       "supported_nips": [],
       "nip11_software": "NFDB",
       "nip11_version": "2.0 γ5"
     },
     "wss://purplepag.es/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 455,
+      "rtt_open_ms": 662,
       "supported_nips": [
         1,
         11,
@@ -1000,11 +1000,11 @@
       "nip11_version": "0.2.0"
     },
     "wss://pyramid.fiatjaf.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 389,
+      "rtt_open_ms": 524,
       "supported_nips": [
         1,
         11,
@@ -1026,14 +1026,14 @@
       "nip11_version": "v1.5.0"
     },
     "wss://relay-jp.nostr.wirednet.jp/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "forbidden by upstream (HTTP 403)"
     },
     "wss://relay.0xchat.com/": {
-      "last_checked": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": "2026-09-10T11:07:46Z",
       "consecutive_failures": 13,
       "last_outcome": "blocked",
@@ -1055,25 +1055,25 @@
       "nip11_version": "0.9.6-39-g32a3677"
     },
     "wss://relay.44billion.net/": {
-      "last_checked": "2026-12-28T00:52:17Z",
-      "last_success": "2026-12-28T00:52:17Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 124
+      "rtt_open_ms": 193
     },
     "wss://relay.bitcoinpark.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 502 during WebSocket handshake"
     },
     "wss://relay.coinos.io/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 356,
+      "rtt_open_ms": 353,
       "supported_nips": [
         1,
         2,
@@ -1090,9 +1090,9 @@
       "nip11_version": "1.1.0-beta5"
     },
     "wss://relay.damus.io/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": "2026-12-27T19:34:45Z",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 503 during WebSocket handshake",
       "supported_nips": [
@@ -1111,11 +1111,11 @@
       "nip11_version": "1.1.0-158-gb705403ddf49"
     },
     "wss://relay.divine.video/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 143,
+      "rtt_open_ms": 418,
       "supported_nips": [
         1,
         4,
@@ -1151,11 +1151,11 @@
       "nip11_version": "0.1.0"
     },
     "wss://relay.fountain.fm/": {
-      "last_checked": "2026-12-28T00:52:22Z",
-      "last_success": "2026-12-28T00:52:22Z",
+      "last_checked": "2026-12-28T11:08:12Z",
+      "last_success": "2026-12-28T11:08:12Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 631,
+      "rtt_open_ms": 1225,
       "supported_nips": [
         1,
         2,
@@ -1166,11 +1166,11 @@
       ]
     },
     "wss://relay.getalby.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 484,
+      "rtt_open_ms": 675,
       "supported_nips": [
         1,
         11,
@@ -1183,16 +1183,16 @@
       "nip11_version": "2.0.0"
     },
     "wss://relay.groups.nip29.com/": {
-      "last_checked": "2026-12-28T00:52:22Z",
+      "last_checked": "2026-12-28T11:08:09Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "tls error: received fatal alert: InternalError"
     },
     "wss://relay.mleku.dev/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-12-27T19:34:46Z",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 503 during WebSocket handshake",
       "supported_nips": [
@@ -1215,9 +1215,9 @@
       "nip11_version": "0.66.10"
     },
     "wss://relay.mostr.pub/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
       "last_success": "2026-09-19T22:52:29Z",
-      "consecutive_failures": 313,
+      "consecutive_failures": 314,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 301 during WebSocket handshake",
       "supported_nips": [
@@ -1236,11 +1236,11 @@
       "nip11_version": "1.0.4"
     },
     "wss://relay.nos.social/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 117,
+      "rtt_open_ms": 307,
       "supported_nips": [
         1,
         2,
@@ -1260,25 +1260,25 @@
       "nip11_version": "1.0.3"
     },
     "wss://relay.nostr.ai/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: Name or service not known"
     },
     "wss://relay.nostr.band/": {
-      "last_checked": "2026-12-28T00:53:20Z",
+      "last_checked": "2026-12-28T11:09:08Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "probe timed out after 30s"
     },
     "wss://relay.nostr.moe/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 834,
+      "rtt_open_ms": 1262,
       "supported_nips": [
         1,
         2,
@@ -1304,11 +1304,11 @@
       "nip11_version": "0.4.7"
     },
     "wss://relay.nostr.net/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 515,
+      "rtt_open_ms": 699,
       "supported_nips": [
         1,
         2,
@@ -1327,18 +1327,18 @@
       "nip11_version": "1.1.4-151-g1d71b84"
     },
     "wss://relay.nostr.or.jp/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: Name or service not known"
     },
     "wss://relay.nostr.wirednet.jp/": {
-      "last_checked": "2026-12-28T00:52:20Z",
-      "last_success": "2026-12-28T00:52:20Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 889,
+      "rtt_open_ms": 888,
       "supported_nips": [
         1,
         2,
@@ -1355,11 +1355,11 @@
       "nip11_version": "1.0.4-2-gc15be27"
     },
     "wss://relay.nostrzh.org/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 390,
+      "rtt_open_ms": 465,
       "supported_nips": [
         1,
         11,
@@ -1378,11 +1378,11 @@
       "nip11_version": "v1.5.0-nostr-zh.3ef8a9a3"
     },
     "wss://relay.noswhere.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 581,
+      "rtt_open_ms": 902,
       "supported_nips": [
         1,
         11,
@@ -1392,25 +1392,25 @@
       "nip11_version": "0.0.1"
     },
     "wss://relay.npub.bar/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:11Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: Temporary failure in name resolution"
     },
     "wss://relay.olas.app/": {
-      "last_checked": "2026-12-28T00:52:21Z",
+      "last_checked": "2026-12-28T11:08:09Z",
       "last_success": "2026-11-26T16:44:25Z",
-      "consecutive_failures": 75,
+      "consecutive_failures": 76,
       "last_outcome": "failure",
       "last_error": "tls error: tls handshake eof"
     },
     "wss://relay.primal.net/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 391,
+      "rtt_open_ms": 586,
       "supported_nips": [
         1,
         2,
@@ -1426,11 +1426,11 @@
       "nip11_version": "1.1.3"
     },
     "wss://relay.snort.social/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 421,
+      "rtt_open_ms": 522,
       "supported_nips": [
         1,
         9,
@@ -1440,11 +1440,11 @@
       "nip11_version": "0.2.0"
     },
     "wss://relay.tchncs.de/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 508,
+      "rtt_open_ms": 864,
       "supported_nips": [
         1,
         2,
@@ -1461,11 +1461,11 @@
       "nip11_version": "1.0.4"
     },
     "wss://relay.wikifreedia.xyz/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 441,
+      "rtt_open_ms": 734,
       "supported_nips": [
         1,
         11,
@@ -1481,11 +1481,11 @@
       "nip11_version": "n/a"
     },
     "wss://relays.land/spatianostra": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 406,
+      "rtt_open_ms": 829,
       "supported_nips": [
         1,
         11,
@@ -1497,25 +1497,25 @@
       "nip11_version": "n/a"
     },
     "wss://rss.nos.social/": {
-      "last_checked": "2026-12-28T00:53:21Z",
+      "last_checked": "2026-12-28T11:09:09Z",
       "last_success": null,
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "last_outcome": "failure",
       "last_error": "probe timed out after 30s"
     },
     "wss://rsslay.fiatjaf.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": null,
       "consecutive_failures": 0,
       "last_outcome": "blocked",
       "last_error": "dns lookup failed: failed to lookup address information: Name or service not known"
     },
     "wss://thecitadel.nostr1.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 148,
+      "rtt_open_ms": 142,
       "supported_nips": [
         1,
         2,
@@ -1537,11 +1537,11 @@
       "nip11_version": "strfry v315-3cff8c9"
     },
     "wss://theforest.nostr1.com/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:05Z",
+      "last_success": "2026-12-28T11:08:05Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 93,
+      "rtt_open_ms": 168,
       "supported_nips": [
         1,
         2,
@@ -1563,9 +1563,9 @@
       "nip11_version": "strfry v315-3cff8c9"
     },
     "wss://topic.relays.land/ask": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-08-31T20:45:43Z",
-      "consecutive_failures": 402,
+      "consecutive_failures": 403,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake",
       "supported_nips": [
@@ -1582,9 +1582,9 @@
       "nip11_version": "n/a"
     },
     "wss://topic.relays.land/complaint": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-08-31T20:45:43Z",
-      "consecutive_failures": 402,
+      "consecutive_failures": 403,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake",
       "supported_nips": [
@@ -1601,9 +1601,9 @@
       "nip11_version": "n/a"
     },
     "wss://topic.relays.land/left": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-08-31T20:45:43Z",
-      "consecutive_failures": 402,
+      "consecutive_failures": 403,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake",
       "supported_nips": [
@@ -1620,11 +1620,11 @@
       "nip11_version": "n/a"
     },
     "wss://topic.relays.land/praise": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 364,
+      "rtt_open_ms": 480,
       "supported_nips": [
         1,
         11,
@@ -1639,9 +1639,9 @@
       "nip11_version": "n/a"
     },
     "wss://topic.relays.land/uncommon": {
-      "last_checked": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
       "last_success": "2026-08-31T20:45:43Z",
-      "consecutive_failures": 402,
+      "consecutive_failures": 403,
       "last_outcome": "failure",
       "last_error": "unexpected HTTP status 200 during WebSocket handshake",
       "supported_nips": [
@@ -1658,11 +1658,11 @@
       "nip11_version": "n/a"
     },
     "wss://topic.relays.land/whales": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 381,
+      "rtt_open_ms": 496,
       "supported_nips": [
         1,
         11,
@@ -1677,11 +1677,11 @@
       "nip11_version": "n/a"
     },
     "wss://trending.relays.land/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 419,
+      "rtt_open_ms": 537,
       "supported_nips": [
         1,
         11,
@@ -1693,9 +1693,9 @@
       "nip11_version": "n/a"
     },
     "wss://wot.dergigi.com/": {
-      "last_checked": "2026-12-28T00:53:21Z",
+      "last_checked": "2026-12-28T11:09:08Z",
       "last_success": "2026-11-20T11:15:59Z",
-      "consecutive_failures": 93,
+      "consecutive_failures": 94,
       "last_outcome": "failure",
       "last_error": "probe timed out after 30s",
       "supported_nips": [
@@ -1710,11 +1710,11 @@
       "nip11_version": "v0.1.18"
     },
     "wss://wot.girino.org/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 208,
+      "rtt_open_ms": 244,
       "supported_nips": [
         1,
         11,
@@ -1728,11 +1728,11 @@
       "nip11_version": "dev"
     },
     "wss://wot.nostr.net/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 455,
+      "rtt_open_ms": 570,
       "supported_nips": [
         1,
         11,
@@ -1745,11 +1745,11 @@
       "nip11_version": ""
     },
     "wss://wot.utxo.one/": {
-      "last_checked": "2026-12-28T00:52:18Z",
-      "last_success": "2026-12-28T00:52:18Z",
+      "last_checked": "2026-12-28T11:08:06Z",
+      "last_success": "2026-12-28T11:08:06Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 118,
+      "rtt_open_ms": 292,
       "supported_nips": [
         40,
         9,
@@ -1759,11 +1759,11 @@
       "nip11_version": "0.2.1"
     },
     "wss://yabu.me/": {
-      "last_checked": "2026-12-28T00:52:19Z",
-      "last_success": "2026-12-28T00:52:19Z",
+      "last_checked": "2026-12-28T11:08:07Z",
+      "last_success": "2026-12-28T11:08:07Z",
       "consecutive_failures": 0,
       "last_outcome": "success",
-      "rtt_open_ms": 747,
+      "rtt_open_ms": 632,
       "supported_nips": [
         1,
         2,
